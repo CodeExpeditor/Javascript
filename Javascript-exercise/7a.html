@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Javascript Exercise 7a</title>
+</head>
+
+<body>
+  <script>
+    function greet(name) {
+      if (!name) {
+        return `Hi there!`;
+      } else {
+        return `Hello ${name}!`;  // Fixed: moved ! inside template
+      }
+    }
+
+    console.log(greet('Deepakkumar'));      // Logs: "Hello Deepakkumar!"
+    console.log(greet());                    // Logs: "Hi there!"
+    console.log(greet("Sampath kumar"));  
+  </script>
+</body>
+
+</html>

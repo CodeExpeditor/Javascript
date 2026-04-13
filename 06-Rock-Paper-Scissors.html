@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Rock Paper Scissors</title>
+</head>
+
+<body>
+  <p> Rock Paper Scissors</p>
+  <button onClick="
+  const randomNumber = Math.random();
+  let computerMove = '';
+
+  if(randomNumber >= 0 && randomNumber <0.33){
+    computerMove ='Rock';}
+  else if(randomNumber >= 0.33 && randomNumber < 0.66){
+    computerMove ='Paper';} 
+  else if(randomNumber >= 0.66 && randomNumber <= 1){
+    computerMove ='Scissors';} 
+  else {
+    alert('You chose something else and you lost');}
+    let result ='';
+  if(computerMove === 'Rock'){
+    result= 'tie.';
+  }
+  else if( computerMove === 'Paper'){
+    result= 'you lose.';
+  }
+  else if( computerMove === 'Scissors'){
+    result= 'you win.';
+  }
+
+  alert(` You picked rock. Compter picked ${computerMove}. ${result}`);
+  ">Rock</button>
+
+
+  <button onClick="
+  const randomNumber1 = Math.random();
+  let computerMove1='';
+
+  if(randomNumber1 >=0 && randomNumber1 < 0.33){
+    computerMove1='Rock';}
+    else if(randomNumber1 >=0.33 && randomNumber1 < 0.66)
+      computerMove1='Paper';
+      else if(randomNumber1 >=0.66 && randomNumber1 <=1)
+        computerMove1='Scissors';
+        else{
+          alert('You chose something else and you lost');}
+  let result1='';
+    if(computerMove1 === 'Rock'){
+      result1='you win.';
+      }
+      else if(computerMove1 === 'Paper'){
+        result1='tie.';
+          }
+          else if(computerMove1 === 'Scissors'){
+            result1='you loose.';
+          }
+          alert(` You picked paper. Compter picked ${computerMove1}. ${result1}`);
+  ">Paper</button>
+
+  <button onClick="
+  const randomNumber2 = Math.random();
+  let computerMove2='';
+  if(randomNumber2 >=0 && randomNumber2 <0.33) {
+    computerMove2='Rock';}
+    else if(randomNumber2 >=0.33 && randomNumber2 < 0.66)
+      computerMove2='Paper';
+      else if(randomNumber2 >=0.66 && randomNumber2 <=1)
+        computerMove2='Scissors';
+        else{
+          alert('You chose something else and you lost');}
+  let result2='';
+    if(computerMove2 === 'Rock'){
+            result2='you loose.';
+          }
+          else if(computerMove2 === 'Paper'){
+            result2='you win.';
+          }
+          else if(computerMove2 === 'Scissors'){
+            result2='tie.';
+          }
+          alert(` You picked scissors. Compter picked ${computerMove2}. ${result2}`); 
+  ">Scissors</button>
+</body>
+
+</html>

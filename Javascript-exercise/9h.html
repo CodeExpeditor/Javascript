@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Javascript Exercise 9h</title>
+</head>
+
+<body>
+  <input type="text" placeholder="Type something" class="js-input" onkeyup="handleInputkeyup(event)">
+  <p class="js-result"> </p>
+
+  <script>
+    function handleInputkeyup(event) {
+      document.querySelector('.js-result').innerHTML = `You typed : ${event.target.value}`;
+    }
+  </script>
+</body>
+
+</html>
